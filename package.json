@@ -1,0 +1,10 @@
+{
+  "name": "skat-meister",
+  "version": "1.0.0",
+  "description": "Skat against two computer opponents, in one HTML file.",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/rules.test.js && node test/rules.test.js --rare"
+  }
+}
